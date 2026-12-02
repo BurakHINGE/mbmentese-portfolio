@@ -142,10 +142,16 @@ for file in html_files:
     if '404.html' in file:
         continue
     url = get_canonical_url(file)
+    if url == DOMAIN:
+        priority = "1.0"
+    elif url in [f"{DOMAIN}/hakkimda", f"{DOMAIN}/projeler", f"{DOMAIN}/blog"]:
+        priority = "0.9"
+    else:
+        priority = "0.8"
     sitemap_content += f'''  <url>
     <loc>{url}</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>{priority}</priority>
   </url>\n'''
 
 sitemap_content += '</urlset>'
