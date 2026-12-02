@@ -1,27 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mburakmentese.dev/hakkimda</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mburakmentese.dev/blog</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mburakmentese.dev</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mburakmentese.dev/hakkimda</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mburakmentese.dev/projeler</loc>
     <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mburakmentese.dev/blog</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mburakmentese.dev/projeler/local-RAG-assistant</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mburakmentese.dev/blog/vpn-ve-proxy-kavramlari</loc>
+    <loc>https://mburakmentese.dev/projeler/library-management-system</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mburakmentese.dev/projeler/ghost-hunter</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mburakmentese.dev/projeler/marmara-cyber-website</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mburakmentese.dev/blog/local-RAG-bolum-1</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -46,27 +66,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mburakmentese.dev/blog/local-RAG-bolum-1</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mburakmentese.dev/projeler/local-RAG-assistant</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mburakmentese.dev/projeler/library-management-system</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mburakmentese.dev/projeler/ghost-hunter</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mburakmentese.dev/projeler/marmara-cyber-website</loc>
+    <loc>https://mburakmentese.dev/blog/vpn-ve-proxy-kavramlari</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
