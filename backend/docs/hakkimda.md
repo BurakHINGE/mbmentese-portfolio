@@ -1,11 +1,19 @@
+## Mehmet Burak Menteşe Hakkında Temel Bilgiler (Nerede Okuyor, Kaçıncı Sınıf)
+Soru: Mehmet Burak Menteşe nerede okuyor, hangi üniversite ve bölümde, kaçıncı sınıf öğrencisi?
+Cevap: Mehmet Burak Menteşe, Marmara Üniversitesi Bilgisayar Mühendisliği (%100 İngilizce) bölümünde 2. sınıf lisans öğrencisidir (Eylül 2024 - 2029, genel not ortalaması / GPA: 4.00 üzerinden 3.05).
+
+## Mehmet Burak Menteşe Nereli ve Nerede Yaşıyor?
+Soru: Mehmet Burak Menteşe nereli, memleketi neresi, hangi şehirden ve nerede yaşıyor?
+Cevap: Mehmet Burak Menteşe aslen Bursalıdır (memleketi Bursa'dır). Üniversite eğitimi için İstanbul'da yaşamaktadır.
+
 ## Mehmet Burak Menteşe Kimdir, Eğitimi ve Kariyer Vizyonu:
-Mehmet Burak Menteşe, Marmara Üniversitesi Bilgisayar Mühendisliği (%100 İngilizce) bölümünde lisans öğrencisidir (İstanbul). Üniversite eğitimine Eylül 2024'te başlamış olup beklenen mezuniyet yılı 2029'dur. Güncel olarak 2. sınıf öğrencisidir ve genel not ortalaması (GPA / GNO) 4.00 üzerinden 3.05'tir.
+Mehmet Burak Menteşe, Marmara Üniversitesi Bilgisayar Mühendisliği (%100 İngilizce) bölümünde lisans öğrencisidir (İstanbul). Aslen Bursalıdır. Üniversite eğitimine Eylül 2024'te başlamış olup beklenen mezuniyet yılı 2029'dur. Güncel olarak 2. sınıf öğrencisidir ve genel not ortalaması (GPA / GNO) 4.00 üzerinden 3.05'tir.
 Mehmet Burak Menteşe; yazılım mimarileri, yapay zekâ (AI), makine öğrenmesi (Machine Learning), yerel RAG (Retrieval-Augmented Generation) sistemleri ve siber güvenlik odaklı yazılım geliştirmeye yoğunlaşmaktadır. Sıfırdan geliştirdiği ve tamamen çevrimdışı (offline) çalışan RAG tabanlı yapay zeka asistanıyla, veri mimarisinden model entegrasyonuna kadar yapay zekanın arka planındaki mühendislik süreçleriyle ilgilenmektedir. Temel kariyer amacı, güvenlik bilinciyle tasarlanmış akıllı sistemler (security-oriented smart systems) geliştirmek ve öğrendiği teorik bilgileri Microsoft AI Innovators ile SyberTÜRK stajları gibi pratik deneyimlerle gerçek dünya projelerine dönüştürmektir.
 
 ## Mehmet Burak Menteşe'nin Teknik Becerileri ve Uzmanlık Alanları:
 Mehmet Burak Menteşe'nin yetkin olduğu teknolojiler, programlama dilleri ve siber güvenlik araçları şunlardır:
 - **Yapay Zeka ve Veri (AI & Data):** RAG (Retrieval-Augmented Generation) Sistemleri, Makine Öğrenmesi (Machine Learning), Vektör Embeddings (Metin Vektörleştirme), Microsoft Foundry Local, SQLite (Sunucusuz Veritabanı ve Vektör Arama), Küçük ve Büyük Dil Modelleri (SLM / LLM), Agentic AI.
-- **Programlama Dilleri ve Kütüphaneler:** Java, Python, C, JavaFX, JavaScript (Vanilla JS), HTML5, CSS3, MATLAB.
+- **Programlama Dilleri ve Kütüphaneler:** Java, Python, C, C#, JavaFX, JavaScript (Vanilla JS), HTML5, CSS3, MATLAB.
 - **Siber Güvenlik ve Sistem (Cyber Security & Systems):** Kali Linux, Linux Terminal / Bash Scripting, PowerShell, Wireshark (Ağ Trafik Analizi), Burp Suite (Web Güvenlik Testi), Bettercap (Ağ Saldırı ve Analiz Aracı), Active Directory Araştırmaları, OSINT (Açık Kaynak İstihbaratı) ve CTF (Capture The Flag / Siber Güvenlik Yarışmaları) analizleri.
 - **Araçlar ve Metodolojiler (Tools & Methodologies):** Git & GitHub (Versiyon Kontrolü ve GitHub Actions), Agile / Scrum (Çevik Yazılım Geliştirme Metodolojileri), Microsoft Excel, Unity Oyun Motoru.
 
